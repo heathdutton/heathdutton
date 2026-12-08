@@ -4,6 +4,17 @@
 
 ## Recent Side Quests 🕴️
 
+<a href="articles/2026-12-french-curve.md">
+  <img src="https://frenchcurve.app/media/og.jpg" alt="French Curve" width="150" align="left">
+</a>
+
+### [Béziers & Kittens](articles/2026-12-french-curve.md)
+
+Hand lettering to clean vectors on iPad, iPhone and Mac. There may be a cat.
+
+<br clear="left"/>
+<br/>
+
 <a href="articles/2026-10-40hz.md">
   <img src="https://ghlogo.heathdutton.workers.dev/heathdutton/40hz?ratio=3:2" alt="40 Hz" width="150" align="left">
 </a>
